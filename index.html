@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071b18">
+<title>Football Stars</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">★</span><div><b>FOOTBALL STARS</b><small>RISE TO THE TOP</small></div></div>
+    <div class="top-actions"><span class="live-dot"></span><span>EXHIBITION MATCH</span></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">THE BEAUTIFUL GAME STARTS HERE</p><h1>OWN THE<br><em>PITCH.</em></h1><p class="sub">Build your moment. Beat the opposition. Become a legend.</p>
+      <div class="match-meta"><span>⚽ 5-A-SIDE</span><span>•</span><span>90 SECOND MATCH</span><span>•</span><span>ARCADE MODE</span></div></div>
+      <div class="score-panel">
+        <div class="team"><div class="crest home">FS</div><span>STARS FC</span></div>
+        <div class="score"><strong id="scoreHome">0</strong><i>:</i><strong id="scoreAway">0</strong></div>
+        <div class="team"><div class="crest away">⚡</div><span>THUNDER FC</span></div>
+        <div class="clock" id="clock">01:30</div>
+      </div>
+    </section>
+    <section class="game-wrap">
+      <div class="game-heading"><div><span class="live-dot"></span> <b id="status">READY FOR KICK-OFF</b></div><div class="legend"><span><i class="dot blue"></i> YOU</span><span><i class="dot red"></i> OPPONENT</span></div></div>
+      <div class="canvas-frame"><canvas id="game" width="1000" height="620" aria-label="Football game pitch"></canvas>
+        <div class="overlay" id="overlay"><div class="overlay-card"><div class="mini-star">★</div><p class="eyebrow">FOOTBALL STARS</p><h2 id="overlayTitle">IT'S MATCH DAY.</h2><p id="overlayText">Take control and lead Stars FC to victory.</p><button id="startBtn">KICK OFF <span>→</span></button><small>WASD / ARROW KEYS TO MOVE</small></div></div>
+      </div>
+      <div class="controls">
+        <div class="control-help"><b>HOW TO PLAY</b><span>Move: WASD / Arrows</span><span>Pass: X</span><span>Shoot: Space</span><span>Switch player: C</span></div>
+        <div class="touch-controls">
+          <div class="dpad">
+            <button data-key="ArrowUp" class="up">▲</button><button data-key="ArrowLeft">◀</button><button data-key="ArrowDown">▼</button><button data-key="ArrowRight">▶</button>
+          </div>
+          <div class="action-buttons"><button data-action="pass" class="pass">PASS <small>X</small></button><button data-action="shoot" class="shoot">SHOOT <small>SPACE</small></button></div>
+        </div>
+      </div>
+    </section>
+    <footer><span>FOOTBALL STARS © 2026</span><span>AN ORIGINAL ARCADE FOOTBALL EXPERIENCE</span></footer>
+  </main>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
